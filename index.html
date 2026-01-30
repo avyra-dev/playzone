@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayZone Turf - Premium Sports Facility in Coimbatore</title>
+    <meta name="description" content="Book premium cricket, football, and badminton turfs in Coimbatore. Best sports facility with modern amenities and competitive pricing.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #02040e 0%, #764ba2 100%);
+        }
+        
+        .gradient-overlay {
+            background: linear-gradient(to right, rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9));
+        }
+        
+        .hero-pattern {
+            /* background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); */
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+        
+        .nav-active {
+            color: #667eea !important;
+            font-weight: 600;
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff, #f3f4f6);
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.4);
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.6s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .blog-card img {
+            transition: transform 0.5s ease;
+        }
+        
+        .blog-card:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-3xl font-bold gradient-bg bg-clip-text text-transparent">
+                            <i class="fas fa-futbol"></i> PlayZone
+                        </h1>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="#home" class="nav-link text-gray-700 hover:text-purple-600 transition">Home</a>
+                        <a href="#about" class="nav-link text-gray-700 hover:text-purple-600 transition">About</a>
+                        <a href="#facilities" class="nav-link text-gray-700 hover:text-purple-600 transition">Facilities</a>
+                        <a href="#pricing" class="nav-link text-gray-700 hover:text-purple-600 transition">Pricing</a>
+                        <a href="#events" class="nav-link text-gray-700 hover:text-purple-600 transition">Events</a>
+                        <a href="#blogs" class="nav-link text-gray-700 hover:text-purple-600 transition">Blogs</a>
+                        <a href="#gallery" class="nav-link text-gray-700 hover:text-purple-600 transition">Gallery</a>
+                        <a href="#contact" class="gradient-bg text-white px-6 py-2 rounded-full hover:opacity-90 transition">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-purple-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded">Home</a>
+                <a href="#about" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded">About</a>
+                <a href="#facilities" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded">Facilities</a>
+                <a href="#pricing" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded">Pricing</a>
+                <a href="#events" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded">Events</a>
+                <a href="#blogs" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded">Blogs</a>
+                <a href="#gallery" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded">Gallery</a>
+                <a href="#contact" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 gradient-bg hero-pattern min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-white animate-fade-in">
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                        Premium Sports Turfs in Coimbatore
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 text-purple-100">
+                        Experience world-class facilities for cricket, football, badminton and more. Book your slot today!
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-white text-purple-600 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition text-center">
+                            <i class="fas fa-calendar-check mr-2"></i> Book Now
+                        </a>
+                        <a href="#facilities" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-purple-600 transition text-center">
+                            <i class="fas fa-play-circle mr-2"></i> Explore Facilities
+                        </a>
+                    </div>
+                    <div class="mt-12 grid grid-cols-3 gap-6">
+                        <div>
+                            <h3 class="text-3xl font-bold">5+</h3>
+                            <p class="text-purple-200">Premium Turfs</p>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold">1000+</h3>
+                            <p class="text-purple-200">Happy Players</p>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold">24/7</h3>
+                            <p class="text-purple-200">Open Hours</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=800" alt="Sports Turf" class="rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">About PlayZone Turf</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=800" alt="About Us" class="rounded-2xl shadow-xl">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-800 mb-6">Welcome to Coimbatore's Premier Sports Facility</h3>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        PlayZone Turf is Coimbatore's most trusted sports facility, offering state-of-the-art turfs for cricket, football, badminton, and various other sports. Located in the heart of the city, we provide a premium playing experience with world-class infrastructure.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        Our mission is to promote healthy living and sportsmanship by providing accessible, high-quality sports facilities to everyone in Coimbatore and surrounding areas.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-purple-100 p-3 rounded-full">
+                                <i class="fas fa-star text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Premium Quality</h4>
+                                <p class="text-gray-600 text-sm">International standard turfs</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-purple-100 p-3 rounded-full">
+                                <i class="fas fa-shield-alt text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Safe & Secure</h4>
+                                <p class="text-gray-600 text-sm">24/7 security & CCTV</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-purple-100 p-3 rounded-full">
+                                <i class="fas fa-parking text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Free Parking</h4>
+                                <p class="text-gray-600 text-sm">Ample parking space</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-purple-100 p-3 rounded-full">
+                                <i class="fas fa-users text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Expert Staff</h4>
+                                <p class="text-gray-600 text-sm">Professional support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Our Facilities</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Choose from our wide range of premium sports facilities designed for the best playing experience
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cricket Turf -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=600" alt="Cricket Turf" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full font-semibold">
+                            Available
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                            <i class="fas fa-baseball-ball text-purple-600 mr-2"></i> Cricket Turf
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Professional cricket pitch with international quality artificial turf, perfect for practice and matches.
+                        </p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                Full-size pitch
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                Floodlights available
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                Equipment rental
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block text-center gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Football Turf -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1459865264687-595d652de67e?w=600" alt="Football Turf" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full font-semibold">
+                            Available
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                            <i class="fas fa-futbol text-purple-600 mr-2"></i> Football Turf
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Premium synthetic grass football field, ideal for 5-a-side and 7-a-side matches.
+                        </p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                5-a-side & 7-a-side
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                FIFA quality turf
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                Changing rooms
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block text-center gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Badminton Courts -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=600" alt="Badminton Court" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full font-semibold">
+                            Available
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                            <i class="fas fa-table-tennis text-purple-600 mr-2"></i> Badminton Courts
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Indoor badminton courts with wooden flooring and proper lighting for competitive play.
+                        </p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                4 Indoor courts
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                Wooden flooring
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i> 
+                                Racket rental
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block text-center gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Amenities -->
+            <div class="mt-20">
+                <h3 class="text-3xl font-bold text-gray-800 text-center mb-12">Additional Amenities</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="bg-purple-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-restroom text-purple-600 text-3xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-800">Changing Rooms</h4>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-purple-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-shower text-purple-600 text-3xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-800">Shower Facilities</h4>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-purple-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-coffee text-purple-600 text-3xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-800">Cafeteria</h4>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-purple-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-first-aid text-purple-600 text-3xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-800">First Aid</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Pricing & Packages</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Flexible pricing options to suit your needs. Book hourly slots or choose our special packages
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Cricket Pricing -->
+                <div class="bg-gradient-to-br from-purple-50 to-white rounded-2xl shadow-xl p-8 card-hover border-2 border-purple-100">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-baseball-ball text-5xl text-purple-600 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Cricket Turf</h3>
+                        <p class="text-gray-600">Per Hour Booking</p>
+                    </div>
+                    <div class="text-center mb-8">
+                        <p class="text-5xl font-bold text-gray-800">₹800</p>
+                        <p class="text-gray-600 mt-2">per hour</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Full pitch access</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Floodlights included</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Equipment rental available</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Changing rooms</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block text-center gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+                        Book Cricket Turf
+                    </a>
+                </div>
+
+                <!-- Football Pricing -->
+                <div class="bg-gradient-to-br from-purple-600 to-purple-800 rounded-2xl shadow-xl p-8 card-hover transform scale-105 relative">
+                    <div class="absolute top-0 right-0 bg-yellow-400 text-gray-800 px-4 py-1 rounded-bl-2xl rounded-tr-2xl font-semibold text-sm">
+                        POPULAR
+                    </div>
+                    <div class="text-center mb-6">
+                        <i class="fas fa-futbol text-5xl text-white mb-4"></i>
+                        <h3 class="text-2xl font-bold text-white mb-2">Football Turf</h3>
+                        <p class="text-purple-200">Per Hour Booking</p>
+                    </div>
+                    <div class="text-center mb-8">
+                        <p class="text-5xl font-bold text-white">₹1200</p>
+                        <p class="text-purple-200 mt-2">per hour</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-3"></i>
+                            <span class="text-white">5-a-side or 7-a-side</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-3"></i>
+                            <span class="text-white">Premium FIFA quality turf</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-3"></i>
+                            <span class="text-white">Football provided</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-400 mr-3"></i>
+                            <span class="text-white">Bibs & cones available</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block text-center bg-white text-purple-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                        Book Football Turf
+                    </a>
+                </div>
+
+                <!-- Badminton Pricing -->
+                <div class="bg-gradient-to-br from-purple-50 to-white rounded-2xl shadow-xl p-8 card-hover border-2 border-purple-100">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-table-tennis text-5xl text-purple-600 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Badminton Court</h3>
+                        <p class="text-gray-600">Per Hour Booking</p>
+                    </div>
+                    <div class="text-center mb-8">
+                        <p class="text-5xl font-bold text-gray-800">₹400</p>
+                        <p class="text-gray-600 mt-2">per hour</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Indoor court</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Wooden flooring</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Shuttlecocks provided</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Racket rental available</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block text-center gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+                        Book Badminton Court
+                    </a>
+                </div>
+            </div>
+
+            <!-- Monthly Packages -->
+            <div class="mt-16 bg-gradient-to-r from-purple-600 to-purple-800 rounded-2xl p-8 md:p-12 text-white">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-3xl md:text-4xl font-bold mb-4">Monthly Packages Available!</h3>
+                        <p class="text-purple-100 text-lg mb-6">
+                            Save up to 30% with our monthly subscription packages. Perfect for regular players and teams.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-center">
+                                <i class="fas fa-star text-yellow-400 mr-3"></i>
+                                <span>Unlimited bookings</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-star text-yellow-400 mr-3"></i>
+                                <span>Priority booking slots</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-star text-yellow-400 mr-3"></i>
+                                <span>Free equipment rental</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="text-center md:text-right">
+                        <p class="text-sm uppercase tracking-wide mb-2">Starting from</p>
+                        <p class="text-5xl md:text-6xl font-bold mb-6">₹9,999/mo</p>
+                        <a href="#contact" class="inline-block bg-white text-purple-600 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition">
+                            Get Monthly Package
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Upcoming Events</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Join our exciting tournaments and events. Connect with fellow sports enthusiasts!
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Event 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600" alt="Cricket Tournament" class="w-full h-56 object-cover">
+                        <div class="absolute top-4 left-4 bg-red-500 text-white px-4 py-2 rounded-full font-semibold">
+                            Feb 15, 2026
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Cricket Premier League</h3>
+                        <p class="text-gray-600 mb-4">
+                            Join our monthly cricket tournament with exciting prizes and recognition. Teams of 11 players.
+                        </p>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span><i class="far fa-calendar mr-2"></i> Saturday</span>
+                            <span><i class="far fa-clock mr-2"></i> 9:00 AM</span>
+                        </div>
+                        <a href="#contact" class="block text-center gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+                            Register Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600" alt="Football Championship" class="w-full h-56 object-cover">
+                        <div class="absolute top-4 left-4 bg-blue-500 text-white px-4 py-2 rounded-full font-semibold">
+                            Feb 22, 2026
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">5-a-Side Football Cup</h3>
+                        <p class="text-gray-600 mb-4">
+                            Fast-paced 5-a-side football tournament. Trophy and cash prizes for winners!
+                        </p>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span><i class="far fa-calendar mr-2"></i> Sunday</span>
+                            <span><i class="far fa-clock mr-2"></i> 4:00 PM</span>
+                        </div>
+                        <a href="#contact" class="block text-center gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+                            Register Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=600" alt="Badminton Tournament" class="w-full h-56 object-cover">
+                        <div class="absolute top-4 left-4 bg-green-500 text-white px-4 py-2 rounded-full font-semibold">
+                            Mar 01, 2026
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Badminton Doubles Open</h3>
+                        <p class="text-gray-600 mb-4">
+                            Doubles badminton tournament for all skill levels. Partners welcome!
+                        </p>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span><i class="far fa-calendar mr-2"></i> Saturday</span>
+                            <span><i class="far fa-clock mr-2"></i> 10:00 AM</span>
+                        </div>
+                        <a href="#contact" class="block text-center gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+                            Register Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blogs" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Latest from Our Blog</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Tips, tricks, and insights from the world of sports
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Blog 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg blog-card">
+                    <div class="overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1589487391730-58f20eb2c308?w=600" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span class="mr-4"><i class="far fa-calendar mr-2"></i> Jan 25, 2026</span>
+                            <span><i class="far fa-user mr-2"></i> Admin</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 hover:text-purple-600 transition">
+                            10 Tips to Improve Your Cricket Batting
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Master the art of batting with these essential techniques from professional coaches...
+                        </p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-700 transition">
+                            Read More <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg blog-card">
+                    <div class="overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span class="mr-4"><i class="far fa-calendar mr-2"></i> Jan 22, 2026</span>
+                            <span><i class="far fa-user mr-2"></i> Coach Raj</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 hover:text-purple-600 transition">
+                            Essential Warm-up Exercises Before Playing
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Prevent injuries and perform better with these crucial warm-up routines...
+                        </p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-700 transition">
+                            Read More <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Blog 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg blog-card">
+                    <div class="overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span class="mr-4"><i class="far fa-calendar mr-2"></i> Jan 20, 2026</span>
+                            <span><i class="far fa-user mr-2"></i> Team PlayZone</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 hover:text-purple-600 transition">
+                            Benefits of Regular Sports Activities
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Discover how playing sports regularly can improve your physical and mental health...
+                        </p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-700 transition">
+                            Read More <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Photo Gallery</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Take a look at our world-class facilities and happy players
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="gallery-item cursor-pointer overflow-hidden rounded-xl" onclick="openModal(0)">
+                    <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=400" alt="Gallery Image" class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="gallery-item cursor-pointer overflow-hidden rounded-xl" onclick="openModal(1)">
+                    <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?w=400" alt="Gallery Image" class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="gallery-item cursor-pointer overflow-hidden rounded-xl" onclick="openModal(2)">
+                    <img src="https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=400" alt="Gallery Image" class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="gallery-item cursor-pointer overflow-hidden rounded-xl" onclick="openModal(3)">
+                    <img src="https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=400" alt="Gallery Image" class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="gallery-item cursor-pointer overflow-hidden rounded-xl" onclick="openModal(4)">
+                    <img src="https://images.unsplash.com/photo-1519766304817-4f37bda74a26?w=400" alt="Gallery Image" class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="gallery-item cursor-pointer overflow-hidden rounded-xl" onclick="openModal(5)">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400" alt="Gallery Image" class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="gallery-item cursor-pointer overflow-hidden rounded-xl" onclick="openModal(6)">
+                    <img src="https://images.unsplash.com/photo-1577223625816-7546f74e8b5b?w=400" alt="Gallery Image" class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="gallery-item cursor-pointer overflow-hidden rounded-xl" onclick="openModal(7)">
+                    <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=400" alt="Gallery Image" class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">What Our Players Say</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Don't just take our word for it - hear from our satisfied customers
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "Best turf in Coimbatore! The cricket pitch is fantastic and the facilities are top-notch. Our team plays here every weekend."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
+                            R
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Rajesh Kumar</h4>
+                            <p class="text-sm text-gray-500">Cricket Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "Amazing football turf with excellent quality. The staff is friendly and booking process is super easy. Highly recommended!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
+                            P
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Priya Sharma</h4>
+                            <p class="text-sm text-gray-500">Football Player</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "Clean, well-maintained badminton courts. Perfect for serious players. The wooden flooring is excellent and pricing is reasonable."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
+                            A
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Arun Vijay</h4>
+                            <p class="text-sm text-gray-500">Badminton Coach</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Book Your Slot</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Fill in the form below or call us directly to book your favorite turf
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-white rounded-2xl shadow-xl p-8">
+                    <form id="bookingForm" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Your Name *</label>
+                            <input type="text" id="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-600 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Phone Number *</label>
+                            <input type="tel" id="phone" required pattern="[0-9]{10}" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-600 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-600 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Select Facility *</label>
+                            <select id="facility" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-600 focus:outline-none transition">
+                                <option value="">Choose a facility</option>
+                                <option value="cricket">Cricket Turf</option>
+                                <option value="football">Football Turf</option>
+                                <option value="badminton">Badminton Court</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Preferred Date *</label>
+                            <input type="date" id="date" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-600 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Preferred Time *</label>
+                            <select id="time" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-600 focus:outline-none transition">
+                                <option value="">Select time slot</option>
+                                <option value="6am">6:00 AM - 7:00 AM</option>
+                                <option value="7am">7:00 AM - 8:00 AM</option>
+                                <option value="8am">8:00 AM - 9:00 AM</option>
+                                <option value="9am">9:00 AM - 10:00 AM</option>
+                                <option value="10am">10:00 AM - 11:00 AM</option>
+                                <option value="4pm">4:00 PM - 5:00 PM</option>
+                                <option value="5pm">5:00 PM - 6:00 PM</option>
+                                <option value="6pm">6:00 PM - 7:00 PM</option>
+                                <option value="7pm">7:00 PM - 8:00 PM</option>
+                                <option value="8pm">8:00 PM - 9:00 PM</option>
+                                <option value="9pm">9:00 PM - 10:00 PM</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Additional Notes</label>
+                            <textarea id="notes" rows="3" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-600 focus:outline-none transition"></textarea>
+                        </div>
+                        <button type="submit" class="w-full gradient-bg text-white px-8 py-4 rounded-full font-semibold text-lg hover:opacity-90 transition">
+                            <i class="fas fa-paper-plane mr-2"></i> Submit Booking Request
+                        </button>
+                    </form>
+                    <div id="formMessage" class="mt-4 hidden"></div>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <div class="bg-white rounded-2xl shadow-xl p-8 mb-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-map-marker-alt text-purple-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Address</h4>
+                                    <p class="text-gray-600">123 Sports Complex Road,<br>RS Puram, Coimbatore,<br>Tamil Nadu - 641002</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone text-purple-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Phone</h4>
+                                    <p class="text-gray-600">+91 98765 43210</p>
+                                    <p class="text-gray-600">+91 98765 43211</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-purple-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Email</h4>
+                                    <p class="text-gray-600">info@playzoneturf.com</p>
+                                    <p class="text-gray-600">bookings@playzoneturf.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-clock text-purple-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Operating Hours</h4>
+                                    <p class="text-gray-600">Monday - Sunday: 6:00 AM - 10:00 PM</p>
+                                    <p class="text-gray-600 text-sm mt-1">(Open 24/7 with prior booking)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-8 border-t">
+                            <h4 class="font-semibold text-gray-800 mb-4">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-600 hover:text-white transition">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-600 hover:text-white transition">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-600 hover:text-white transition">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-600 hover:text-white transition">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62662.81801129313!2d76.95448671187941!3d11.006620601203988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859b1af05b363%3A0x79847b55a2765875!2sGedee%20Car%20Museum!5e0!3m2!1sen!2sin!4v1769777031683!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">
+                        <i class="fas fa-futbol"></i> PlayZone
+                    </h3>
+                    <p class="text-purple-200 mb-4">
+                        Coimbatore's premier sports facility offering world-class turfs and amenities for all sports enthusiasts.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-purple-200 hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="text-purple-200 hover:text-white transition">About Us</a></li>
+                        <li><a href="#facilities" class="text-purple-200 hover:text-white transition">Facilities</a></li>
+                        <li><a href="#pricing" class="text-purple-200 hover:text-white transition">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Our Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#facilities" class="text-purple-200 hover:text-white transition">Cricket Turf</a></li>
+                        <li><a href="#facilities" class="text-purple-200 hover:text-white transition">Football Turf</a></li>
+                        <li><a href="#facilities" class="text-purple-200 hover:text-white transition">Badminton Courts</a></li>
+                        <li><a href="#events" class="text-purple-200 hover:text-white transition">Events & Tournaments</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Policies</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-purple-200 hover:text-white transition">Booking Policy</a></li>
+                        <li><a href="#" class="text-purple-200 hover:text-white transition">Cancellation Policy</a></li>
+                        <li><a href="#" class="text-purple-200 hover:text-white transition">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-purple-200 hover:text-white transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-purple-400 pt-8 text-center">
+                <p class="text-purple-200">
+                    &copy; 2026 PlayZone Turf Coimbatore. All rights reserved. | Designed with <i class="fas fa-heart text-red-400"></i> for sports lovers
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919876543210?text=Hi, I would like to book a turf" target="_blank" class="whatsapp-float" title="Book via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="fixed inset-0 bg-black bg-opacity-90 hidden z-50 flex items-center justify-center p-4">
+        <div class="max-w-5xl w-full relative">
+            <button onclick="closeModal()" class="absolute -top-12 right-0 text-white text-4xl hover:text-gray-300 transition">
+                <i class="fas fa-times"></i>
+            </button>
+            <button onclick="prevImage()" class="absolute left-0 top-1/2 transform -translate-y-1/2 -translate-x-12 text-white text-4xl hover:text-gray-300 transition">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button onclick="nextImage()" class="absolute right-0 top-1/2 transform -translate-y-1/2 translate-x-12 text-white text-4xl hover:text-gray-300 transition">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <img id="modalImage" src="" alt="Gallery Image" class="w-full h-auto rounded-lg">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
